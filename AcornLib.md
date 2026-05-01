@@ -107,7 +107,7 @@ There are a few template classes you can implement in your mod!
   - Allows you to check if an entity is looking down.
   - Allows you to check if an `ItemDisplayContext` is a GUI variant.
   - Allows you to run a `Runnable` if a development environment.
-  - Allows you to run a `Runnable` if a specified mod is loaded. (An `if` statement should usually be used instead`)
+  - Allows you to run a `Runnable` if a specified mod is loaded (an `if` statement should usually be used instead`).
   - Allows you to check if a specified resource pack is enabled.
   - Allows you to check if the current language is the specified language code.
   - Allows you to format a `String` (eg. turns "test_item" into "Test Item").
@@ -116,6 +116,8 @@ There are a few template classes you can implement in your mod!
   - Allows you to get the current tick delta.
 - `NetworkingUtils`
   - Allows you to send a payload to all players on a server if a `MinecraftServer` or `ServerWorld` is provided. Also allows you to filter players.
+- `ParticleUtils`
+  - Allows you to spawn sweep particles in front of the specified `PlayerEntity`.
 
 # Implementation Guide
 In order to implement AcornLib in your project, you need to do as follows:
