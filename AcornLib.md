@@ -191,6 +191,6 @@ cca_version=ACCORDING_CCA_VERSION
 ## According Versions
 ### Version Order `Minecraft`, `ModMenu`, `MidnightLib`, `CCA`
 - `26.1`, `18.0.0-alpha.6`, `1.9.2+26.1-fabric`, `8.0.0-alpha.4+26.1-rc-2`
-- `1.21.11`, `17.0.0, `1.9.2+1.21.11-fabric`, `7.3.1`
+- `1.21.11`, `17.0.0`, `1.9.2+1.21.11-fabric`, `7.3.1`
 - `1.21.5`, `14.0.0-rc.2`, `1.7.3+1.21.4-fabric`, `NONE`
 - `1.21.1`, `11.0.3`, `1.7.5+1.21.1-fabric`, `6.1.1`
