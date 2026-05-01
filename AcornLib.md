@@ -54,7 +54,28 @@ AcornLib features an extensive API! While there are a few minecraft-version-spec
 - `KillEffectNoDieItem`
   - Allows you to run code after killing an entity, returns whether or not to keep said entity alive. You must also change the entity's current health in order to do this correctly.
 - `ModelVaryingItem`
-  - (IN 1.21.1) Allows you to change what
+  - (**IN 1.21.1**) Allows you to change what `Identifier` model is being used when rendering the current item. Extends `LayeredModelItem`.
+  - (**IN 1.21.11**) Allows you to change what item state is being used when rendering the current item.
+- `ShieldBreaker`
+  - Allows you to set a time for how long to disable the victim's shield if they're hit while blocking.
+- `SprintUsableItem`
+  - Extending this does the same thing as setting `UseEffectsComponent.canSprint` to true in 1.21.11.
+- `SupporterFeaturesItem`
+  - Allows you to get and set the `SKIN` of the current `ItemStack`.
+
+## Registrant
+Registrants allow you to register objects, and register lang for all registered objects. There are currently registrants for: `EntityAttribute`, `BlockEntityType`, `Block`, `ComponentType`, `EntityType`, `Fluid`, `ItemGroup`, `Item`, `ParticleType`, `Potion`, `ScreenHandlerType`, `SoundEvent`, and `StatusEffect`. `RegistrantBase` can also be implemented for custom registries. An example would look like so:
+```java
+public class TestRegistrant extends RegistrantBase<Test> {
+    public TestRegistrant(String modId) {
+        super(modId, TestRegistries.TEST);
+    }
+
+    public void registerLang(RegistryWrapper.WrapperLookup registries, FabricLanguageProvider.TranslationBuilder builder) {
+        //
+    }
+}
+```
 
 # Implementation Guide
 In order to implement AcornLib in your project, you need to do as follows:
