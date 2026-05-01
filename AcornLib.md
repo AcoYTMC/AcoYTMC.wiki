@@ -80,6 +80,43 @@ public class TestRegistrant extends RegistrantBase<Test> {
 }
 ```
 
+## Templates
+There are a few template classes you can implement in your mod!
+
+- `CompatMixinPlugin`
+  - Allows mixins in the `mixin.compat.` package to only load if the specified modId is loaded. An example being a mixin in `com.test.test_mod.mixin.compat.modmenu.TestMixin` would only be loaded if `modmenu` is loaded. This however, does not support mod identifiers with dashes.
+- `LoadShadersEvent`
+  - Allows you to load a shader pack with Iris if the client player is inside a specified world.
+- `StatusEffectBase`
+  - Just a simple base that allows you to instantiate `StatusEffect` constructors.
+
+## Util
+- `DataUtils`
+  - Allows you to register lang for damage types, potions, enchantments (with and without descriptions), and MidnightLib configs.
+  - Allows you to register an item state file (`items/`) when an `ItemModelGenerator` and item is supplied.
+  - Allows you to get an item's translation key with a suffix.
+- `ItemUtils`
+  - Allows you to modify a single item, or a list of item's name color with a decimal code or `String` hex code.
+  - Allows you to check if a stack has an enchantment via a `String` identifier.
+  - Allows you to apply an enchantment to and `ItemStack`.
+  - Allows you to get the level of a specified enchantment on an `ItemStack`.
+  - Allows you to apply a component to all items.
+  - Allows you to get all non-empty `ItemStack`s held by a `LivingEntity`.
+- `MiscUtils`
+  - Allows you to play a sound for all entities in a range.
+  - Allows you to check if an entity is looking down.
+  - Allows you to check if an `ItemDisplayContext` is a GUI variant.
+  - Allows you to run a `Runnable` if a development environment.
+  - Allows you to run a `Runnable` if a specified mod is loaded. (An `if` statement should usually be used instead`)
+  - Allows you to check if a specified resource pack is enabled.
+  - Allows you to check if the current language is the specified language code.
+  - Allows you to format a `String` (eg. turns "test_item" into "Test Item").
+  - Allows you to camel case a `String` (eg. turns "test_item" into "testItem").
+  - Allows you to get the contents of a `String` after a specified `char`.
+  - Allows you to get the current tick delta.
+- `NetworkingUtils`
+  - Allows you to send a payload to all players on a server if a `MinecraftServer` or `ServerWorld` is provided. Also allows you to filter players.
+
 # Implementation Guide
 In order to implement AcornLib in your project, you need to do as follows:
 - In your `build.gradle`, replace your `repositories` block with this, or input the repositories listed here into your block.
