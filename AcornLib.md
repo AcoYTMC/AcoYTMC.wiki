@@ -72,7 +72,10 @@ public class TestRegistrant extends RegistrantBase<Test> {
     }
 
     public void registerLang(RegistryWrapper.WrapperLookup registries, FabricLanguageProvider.TranslationBuilder builder) {
-        //
+        this.toRegister.forEach(test-> {
+            Identifier id = getId(test);
+            builder.add(Util.createTranslationKey("test", id), formatString(id.getPath()));
+        });
     }
 }
 ```
