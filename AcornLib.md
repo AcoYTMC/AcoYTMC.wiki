@@ -1,6 +1,6 @@
 AcornLib is a library is use in almost every single one of my mods, and is used by a few other modders!
 
-## Features!
+# Features!
 AcornLib features an extensive API! While there are a few minecraft-version-specific features, many of them are universal in supported versions!
 > (Something to note: "actively supported versions," are just versions I commonly mod for [1.21.1 and 1.21.11]).
 
@@ -56,7 +56,7 @@ AcornLib features an extensive API! While there are a few minecraft-version-spec
 - `ModelVaryingItem`
   - (IN 1.21.1) Allows you to change what
 
-## Implementation Guide
+# Implementation Guide
 In order to implement AcornLib in your project, you need to do as follows:
 - In your `build.gradle`, replace your `repositories` block with this, or input the repositories listed here into your block.
 ```gradle
