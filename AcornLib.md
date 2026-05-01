@@ -4,6 +4,58 @@ AcornLib is a library is use in almost every single one of my mods, and is used 
 AcornLib features an extensive API! While there are a few minecraft-version-specific features, many of them are universal in supported versions!
 > (Something to note: "actively supported versions," are just versions I commonly mod for [1.21.1 and 1.21.11]).
 
+## Client
+- `RangedSoundInstance` (Credit [BouncingElf10](https://github.com/BouncingElf10/))
+  - Allows you to play a sound at a location, which can only be heard by players within a certain range.
+- `Alignments`
+  - Allows you to align a texture to part of the player's screen, examples in the `AlignmentRenderTest` class.
+- `Easings` (Credit [eeverest](https://github.com/eeverestt))
+  - All the easings from [easings.dev](https://www.easings.dev/).
+
+## Effect
+- `UnclearableEffect`
+  - A status effect that can only be cleared by commands.
+
+## Event
+- `BetterItemTooltipEvent`
+  - A version of `ItemTooltipEvent` that appends before attributes and lore.
+- `CanConsumeItemEvent`
+  - Disallows players from eating specified items.
+- `CanEntityHealEvent`
+  - Disallows players from healing.
+- `CustomRiptideEvent`
+  - Allows you to specify a custom riptide texture to use.
+- `FilterRecipesEvent`
+  - Allows you to filter recipes on datapack load.
+- `RenderOverlayEvent`
+  - Allows you to render an overlay, although this is completely useless since `HudElement` and `HudRenderCallback` exist.
+
+## Item
+- `AcornItemSettings`
+  - Allows you to add AcornLib components to any item the same way one would use default `Item.Settings` (or `Item.Properties` in mojmaps).
+- `AdvancedBlockingItem`
+  - Allows you to specify whether or not a player may block damage.
+- `AdvBurningItem`
+  - Allows you to apply burn time to entities before damaging, allowing for cooked food on mob kill.
+- `ArmPosableItem`
+  - Allows you to pose the player holding said item's arms. In 1.21.11 `entity` is replaced with a `BipedEntityRenderState`.
+- `CritEffectItem`
+  - Allows you to run code on "crit" with an item.
+- `CustomHitParticleItem`
+  - Allows you to spawn particles post-attack.
+- `CustomHitSoundItem`
+  - Allows you to play a sound post-attack.
+- `CustomKillSourceItem`
+  - Allows you to modify the provided `DamageSource` based on the entity the damage is being applied to.
+- `ItemWithSkins`
+  - Allows you to give items skins via AcornLib's `SKIN` component. All it really does is reset the skin if the player is not a supporter. It also allows overriding the `isSupporter` method. Defaults to being an AcoYT supporter.
+- `KillEffectItem`
+  - Allows you to run code after killing an entity.
+- `KillEffectNoDieItem`
+  - Allows you to run code after killing an entity, returns whether or not to keep said entity alive. You must also change the entity's current health in order to do this correctly.
+- `ModelVaryingItem`
+  - (IN 1.21.1) Allows you to change what
+
 ## Implementation Guide
 In order to implement AcornLib in your project, you need to do as follows:
 - In your `build.gradle`, replace your `repositories` block with this, or input the repositories listed here into your block.
