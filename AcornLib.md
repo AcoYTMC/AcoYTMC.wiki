@@ -159,16 +159,16 @@ dependencies {
     // AcornLib
     modImplementation "maven.modrinth:acornlib:${project.acornlib_version}"
 
+    // MixinSquared
+    include(implementation(annotationProcessor("com.github.bawnorton.mixinsquared:mixinsquared-fabric:${project.mixinsquared_version}")))
+
     // Config
     modApi ("com.terraformersmc:modmenu:${project.modmenu_version}")
     modImplementation ("maven.modrinth:midnightlib:${project.midnightlib_version}")
 
     /// ONLY IF 1.21.1
     // Trinkets
-    modCompileOnly "dev.emi:trinkets:${project.trinkets_version}"
-
-    // MixinSquared
-    include(implementation(annotationProcessor("com.github.bawnorton.mixinsquared:mixinsquared-fabric:${project.mixinsquared_version}")))
+    modImplementation "dev.emi:trinkets:${project.trinkets_version}"
 
     // CCA
     modImplementation include("org.ladysnake.cardinal-components-api:cardinal-components-base:${project.cca_version}")
